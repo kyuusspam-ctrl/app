@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "size": { "minWidth": 160, "minHeight": 80 },
+  "style": {
+    "background": "#20242C",
+    "foreground": "#F4F6FC",
+    "accent": "#A8C7FA",
+    "muted": "#9AA3B5",
+    "chip": "#2F3542",
+    "cornerRadius": "24"
+  },
+  "layout": {
+    "type": "column",
+    "style": { "padding": "16", "spacing": "6", "width": "fill", "height": "fill" },
+    "children": [
+      {
+        "type": "row",
+        "style": { "alignVertical": "center", "spacing": "8" },
+        "children": [
+          { "type": "image", "src": "assets/images/logo.png", "contentDescription": "Widget Studio logo", "style": { "width": "20", "height": "20" } },
+          { "type": "text", "text": "WIDGET STUDIO", "style": { "fontSize": "11", "weight": "bold", "color": "$accent" } }
+        ]
+      },
+      { "type": "text", "text": "Hello, Kyu.", "style": { "fontSize": "26", "weight": "bold" } },
+      { "type": "text", "text": "Your first imported widget.", "style": { "fontSize": "12", "color": "$muted", "maxLines": "1" } },
+      { "type": "spacer", "style": { "grow": "true" } },
+      {
+        "type": "row",
+        "showWhen": { "minHeight": 110 },
+        "style": { "spacing": "6" },
+        "children": [
+          { "type": "box", "style": { "background": "$chip", "cornerRadius": "12", "paddingHorizontal": "10", "paddingVertical": "4" },
+            "children": [ { "type": "text", "text": "JSON → Glance", "style": { "fontSize": "11" } } ] },
+          { "type": "box", "showWhen": { "minWidth": 230 }, "style": { "background": "$chip", "cornerRadius": "12", "paddingHorizontal": "10", "paddingVertical": "4" },
+            "children": [ { "type": "text", "text": "Resize me", "style": { "fontSize": "11", "color": "$accent" } } ] }
+        ]
+      }
+    ]
+  },
+  "logic": {}
+}

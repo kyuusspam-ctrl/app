@@ -1,0 +1,10 @@
+{
+  "formatVersion": 1,
+  "id": "studio.sample-clock",
+  "name": "Sample Clock",
+  "version": "1.1.0",
+  "description": "Demo of column, row, box, text, image and spacer with theme tokens and responsive rules.",
+  "entry": "widget.json",
+  "minHostVersion": "0.2.0",
+  "permissions": []
+}
